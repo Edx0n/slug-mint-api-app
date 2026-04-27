@@ -1,0 +1,1 @@
+export interface SlugEntry { id: string; original: string; slug: string; createdAt: string; }
